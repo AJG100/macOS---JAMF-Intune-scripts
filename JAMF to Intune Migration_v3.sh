@@ -19,7 +19,7 @@
 # Replace these with your Jamf Pro details
 JAMF_PRO_URL="https://johnsoncontrols.jamfcloud.com"  # URL of your Jamf Pro server
 USERNAME="intune-migration"                          # This should be a Jamf Pro user with the Jamf Pro Server Action 'Send Computer Unmanage Command' enabled and Jamf Pro Server Objects 'Computers' Read.
-PASSWORD="SmoothM!gr@tion"                           # Password for the above user
+PASSWORD=""                           # Password for the above user
 LOG="/Library/Logs/Microsoft/IntuneScripts/intuneMigration/intuneMigration.log"
 JAMF_API_VERSION="new"     # Set to "classic" for (JSSResource) or new for (api) to use the classic or new API
 
